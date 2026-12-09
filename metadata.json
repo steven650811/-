@@ -1,0 +1,6 @@
+{
+  "name": "北北基桃宜步道誌",
+  "description": "北北基桃宜（台北、新北、基隆、桃園、宜蘭）分齡難度步道導覽，整合 Google 地圖探索與即時天氣預報。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
